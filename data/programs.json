@@ -1,0 +1,55 @@
+[
+  {
+    "name": "Kubestronaut",
+    "exams": [
+      "cka",
+      "ckad",
+      "cks",
+      "kcna",
+      "kcsa"
+    ],
+    "changes": [
+      {
+        "date": "2027-02-15",
+        "adds": [
+          "ckne"
+        ]
+      }
+    ],
+    "source": "https://www.cncf.io/training/kubestronaut/",
+    "checked": "2026-12-08",
+    "slug": "kubestronaut"
+  },
+  {
+    "name": "Golden Kubestronaut",
+    "exams": [
+      "kcna",
+      "ckad",
+      "cka",
+      "kcsa",
+      "cks",
+      "lfcs",
+      "pca",
+      "otca",
+      "cgoa",
+      "capa",
+      "ica",
+      "cca",
+      "kca",
+      "cba",
+      "cnpa",
+      "cnpe"
+    ],
+    "changes": [
+      {
+        "date": "2027-02-15",
+        "adds": [
+          "ckne"
+        ]
+      }
+    ],
+    "source": "https://www.cncf.io/training/kubestronaut/",
+    "checked": "2026-12-08",
+    "slug": "golden-kubestronaut"
+  }
+]

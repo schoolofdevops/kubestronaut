@@ -1,0 +1,19 @@
+[
+  {"id":"kcna","exam":"Kubernetes and Cloud Native Associate","type":"multiple-choice","minutes":90,"questions":60,"passMark":75,"status":"planned"},
+  {"id":"ckad","exam":"Certified Kubernetes Application Developer","type":"hands-on","minutes":120,"questions":null,"passMark":66,"status":"planned"},
+  {"id":"cka","exam":"Certified Kubernetes Administrator","type":"hands-on","minutes":120,"questions":null,"passMark":66,"status":"in-build"},
+  {"id":"kcsa","exam":"Kubernetes and Cloud Native Security Associate","type":"multiple-choice","minutes":90,"questions":60,"passMark":75,"status":"planned"},
+  {"id":"cks","exam":"Certified Kubernetes Security Specialist","type":"hands-on","minutes":120,"questions":null,"passMark":67,"status":"planned","after":["cka"]},
+  {"id":"ckne","exam":"Certified Kubernetes Network Engineer","type":"hands-on","minutes":120,"questions":null,"passMark":67,"status":"planned","after":["cka"]},
+  {"id":"lfcs","exam":"Linux Foundation Certified System Administrator","type":"hands-on","minutes":120,"questions":null,"passMark":67,"status":"planned"},
+  {"id":"pca","exam":"Prometheus Certified Associate","type":"multiple-choice","minutes":90,"questions":60,"passMark":75,"status":"planned"},
+  {"id":"otca","exam":"OpenTelemetry Certified Associate","type":"multiple-choice","minutes":90,"questions":60,"passMark":75,"status":"planned"},
+  {"id":"cgoa","exam":"Certified GitOps Associate","type":"multiple-choice","minutes":90,"questions":60,"passMark":75,"status":"planned"},
+  {"id":"capa","exam":"Certified Argo Project Associate","type":"multiple-choice","minutes":90,"questions":60,"passMark":75,"status":"planned"},
+  {"id":"ica","exam":"Istio Certified Associate","type":"hands-on","minutes":null,"questions":null,"passMark":null,"status":"planned"},
+  {"id":"cca","exam":"Cilium Certified Associate","type":"multiple-choice","minutes":90,"questions":60,"passMark":75,"status":"planned"},
+  {"id":"kca","exam":"Kyverno Certified Associate","type":"multiple-choice","minutes":90,"questions":60,"passMark":75,"status":"planned"},
+  {"id":"cba","exam":"Certified Backstage Associate","type":"multiple-choice","minutes":90,"questions":60,"passMark":75,"status":"planned"},
+  {"id":"cnpa","exam":"Certified Cloud Native Platform Engineering Associate","type":"multiple-choice","minutes":120,"questions":85,"passMark":75,"status":"planned"},
+  {"id":"cnpe","exam":"Certified Cloud Native Platform Engineer","type":"hands-on","minutes":120,"questions":null,"passMark":64,"status":"planned"}
+]
