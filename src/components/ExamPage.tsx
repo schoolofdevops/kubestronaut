@@ -60,7 +60,7 @@ export default function ExamPage({ examId }: { examId: string }): React.JSX.Elem
         <p>
           Status: <strong>{statusLabel(c.status)}</strong>.{' '}
           {href
-            ? <>The course site is open. <a href={href}>Open the {label} course</a>.</>
+            ? <>The course site is open. <a href={href}>Open the {label} course</a>.{c.note ? ` ${c.note}` : ''}</>
             : c.status === 'in-build'
               ? 'We are building this course now. It has no course site yet.'
               : 'This course is planned. We have not started the build.'}

@@ -1,7 +1,7 @@
 [
   {"id":"kcna","exam":"Kubernetes and Cloud Native Associate","type":"multiple-choice","minutes":90,"questions":60,"passMark":75,"status":"planned"},
   {"id":"ckad","exam":"Certified Kubernetes Application Developer","type":"hands-on","minutes":120,"questions":null,"passMark":66,"status":"planned"},
-  {"id":"cka","exam":"Certified Kubernetes Administrator","type":"hands-on","minutes":120,"questions":null,"passMark":66,"status":"in-build"},
+  {"id":"cka","exam":"Certified Kubernetes Administrator","type":"hands-on","minutes":120,"questions":null,"passMark":66,"status":"live","note":"Open and still being built. New days are added as they are written."},
   {"id":"kcsa","exam":"Kubernetes and Cloud Native Security Associate","type":"multiple-choice","minutes":90,"questions":60,"passMark":75,"status":"planned"},
   {"id":"cks","exam":"Certified Kubernetes Security Specialist","type":"hands-on","minutes":120,"questions":null,"passMark":67,"status":"planned","after":["cka"]},
   {"id":"ckne","exam":"Certified Kubernetes Network Engineer","type":"hands-on","minutes":120,"questions":null,"passMark":67,"status":"planned","after":["cka"]},

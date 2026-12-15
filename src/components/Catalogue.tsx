@@ -35,6 +35,7 @@ export default function Catalogue(): React.JSX.Element {
             </ul>
             <span className={`badge-status badge-${c.status}`}>{statusLabel(c.status)}</span>
             {href && <> <a href={href}>Open the {examLabel(c.id)} course</a></>}
+            {c.note && <p>{c.note}</p>}
           </div>
         );
       })}

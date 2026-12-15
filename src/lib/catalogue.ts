@@ -10,6 +10,7 @@ export type Course = {
   passMark: number | null;
   status: 'planned' | 'in-build' | 'live';
   after?: string[];
+  note?: string;
 };
 export type Program = {
   name: string;
@@ -36,7 +37,7 @@ export function examLabel(id: string): string {
 }
 
 export function statusLabel(s: Course['status']): string {
-  return s === 'live' ? 'Live' : s === 'in-build' ? 'In build' : 'Planned';
+  return s === 'live' ? 'Open' : s === 'in-build' ? 'In build' : 'Planned';
 }
 
 // Programs a course counts for, with the date if it joins later.

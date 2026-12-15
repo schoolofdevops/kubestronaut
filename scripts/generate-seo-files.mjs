@@ -17,7 +17,7 @@ const date = (iso) => { const [y, m, d] = iso.split('-').map(Number); return `${
 const list = (ids) => { const u = ids.map(up); return u.length < 2 ? u.join('') : `${u.slice(0, -1).join(', ')} and ${u.at(-1)}`; };
 const type = (t) => (t === 'hands-on' ? 'hands-on' : 'multiple choice');
 const live = courses.filter((c) => c.status === 'live');
-const label = { live: 'Live', 'in-build': 'In build', planned: 'Planned' };
+const label = { live: 'Open', 'in-build': 'In build', planned: 'Planned' };
 
 // robots.txt: allow everyone, AI crawlers included. List the landing sitemap and each live course sitemap.
 const robots = [

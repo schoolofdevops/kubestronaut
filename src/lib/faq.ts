@@ -67,7 +67,7 @@ export const EXTRA_QA: QA[] = [
     q: 'Which courses can I open today?',
     a: liveCount === 0
       ? `None yet. The Certified Kubernetes Administrator (CKA) course is being built now. The other courses are planned. The catalogue shows the true state of each one.`
-      : `${liveCount} course site${liveCount === 1 ? ' is' : 's are'} open. The catalogue shows the state of each course.`,
+      : `${liveCount} course site${liveCount === 1 ? ' is' : 's are'} open. A course that is open may still be growing: new days are added as they are written. The catalogue shows the state of each course.`,
   },
   {
     id: 'licence',
