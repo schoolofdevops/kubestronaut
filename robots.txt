@@ -1,0 +1,5 @@
+# All crawlers are welcome, including AI crawlers.
+User-agent: *
+Allow: /
+
+Sitemap: https://kubestronaut.schoolofdevops.com/sitemap.xml

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkkubestronaut_landing=self.webpackChunkkubestronaut_landing||[]).push([["38"],{5989(e){e.exports={examId:"ckne"}}}]);

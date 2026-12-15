@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkkubestronaut_landing=self.webpackChunkkubestronaut_landing||[]).push([["855"],{1740(e){e.exports={examId:"ica"}}}]);

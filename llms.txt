@@ -1,0 +1,37 @@
+# Kubestronaut Path
+
+> An open learning initiative by School of DevOps. One course for each Kubestronaut and Golden Kubestronaut exam, with free lessons, labs and slide decks. This is an independent project of School of DevOps. It is not affiliated with, sponsored by or endorsed by the Cloud Native Computing Foundation or The Linux Foundation, and it is not official.
+
+Free on this site: lessons, labs and slide decks (CC BY-NC-SA 4.0). Paid, on Udemy, not open yet: videos, quizzes, timed drills and mock exams.
+
+## Pages
+- [Home](https://kubestronaut.schoolofdevops.com/): what the path is and the main questions answered
+- [Courses](https://kubestronaut.schoolofdevops.com/courses/): every exam, its type and the true state of its course
+- [Kubestronaut](https://kubestronaut.schoolofdevops.com/kubestronaut/): the exams of the program and a suggested order
+- [Golden Kubestronaut](https://kubestronaut.schoolofdevops.com/golden-kubestronaut/): the exams of the program and a suggested order
+- [Questions and answers](https://kubestronaut.schoolofdevops.com/faq/)
+- [About](https://kubestronaut.schoolofdevops.com/about/)
+- [Licence](https://kubestronaut.schoolofdevops.com/licence/)
+- [Full text for AI assistants](https://kubestronaut.schoolofdevops.com/llms-full.txt)
+
+## Exams
+- [KCNA: Kubernetes and Cloud Native Associate](https://kubestronaut.schoolofdevops.com/exams/kcna/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
+- [CKAD: Certified Kubernetes Application Developer](https://kubestronaut.schoolofdevops.com/exams/ckad/): hands-on exam, 120 minutes, pass mark 66%. Course: Planned.
+- [CKA: Certified Kubernetes Administrator](https://kubestronaut.schoolofdevops.com/exams/cka/): hands-on exam, 120 minutes, pass mark 66%. Course: In build.
+- [KCSA: Kubernetes and Cloud Native Security Associate](https://kubestronaut.schoolofdevops.com/exams/kcsa/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
+- [CKS: Certified Kubernetes Security Specialist](https://kubestronaut.schoolofdevops.com/exams/cks/): hands-on exam, 120 minutes, pass mark 67%. Course: Planned.
+- [CKNE: Certified Kubernetes Network Engineer](https://kubestronaut.schoolofdevops.com/exams/ckne/): hands-on exam, 120 minutes, pass mark 67%. Course: Planned.
+- [LFCS: Linux Foundation Certified System Administrator](https://kubestronaut.schoolofdevops.com/exams/lfcs/): hands-on exam, 120 minutes, pass mark 67%. Course: Planned.
+- [PCA: Prometheus Certified Associate](https://kubestronaut.schoolofdevops.com/exams/pca/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
+- [OTCA: OpenTelemetry Certified Associate](https://kubestronaut.schoolofdevops.com/exams/otca/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
+- [CGOA: Certified GitOps Associate](https://kubestronaut.schoolofdevops.com/exams/cgoa/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
+- [CAPA: Certified Argo Project Associate](https://kubestronaut.schoolofdevops.com/exams/capa/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
+- [ICA: Istio Certified Associate](https://kubestronaut.schoolofdevops.com/exams/ica/): hands-on exam. Course: Planned.
+- [CCA: Cilium Certified Associate](https://kubestronaut.schoolofdevops.com/exams/cca/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
+- [KCA: Kyverno Certified Associate](https://kubestronaut.schoolofdevops.com/exams/kca/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
+- [CBA: Certified Backstage Associate](https://kubestronaut.schoolofdevops.com/exams/cba/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
+- [CNPA: Certified Cloud Native Platform Engineering Associate](https://kubestronaut.schoolofdevops.com/exams/cnpa/): multiple choice exam, 120 minutes, 85 questions, pass mark 75%. Course: Planned.
+- [CNPE: Certified Cloud Native Platform Engineer](https://kubestronaut.schoolofdevops.com/exams/cnpe/): hands-on exam, 120 minutes, pass mark 64%. Course: Planned.
+
+## Live courses
+None yet. The courses are being built in the open.
