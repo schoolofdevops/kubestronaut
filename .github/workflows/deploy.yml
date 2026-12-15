@@ -1,0 +1,33 @@
+name: Deploy landing site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write # the repo's own GITHUB_TOKEN pushes to gh-pages; nothing else is used
+
+concurrency:
+  group: landing-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      # Publishes the build to the ROOT of gh-pages. It deletes only the files the previous landing deploy
+      # wrote (listed in .landing-manifest.json) and refuses to write into any other folder, so course
+      # folders (cka/, ckad/, ...) are never touched. See README, "How deploy keeps the course folders".
+      - name: Publish to gh-pages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: scripts/publish-to-branch.sh build "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
