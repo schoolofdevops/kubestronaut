@@ -17,7 +17,7 @@ Free on this site: lessons, labs and slide decks (CC BY-NC-SA 4.0). Paid, on Ude
 ## Exams
 - [KCNA: Kubernetes and Cloud Native Associate](https://kubestronaut.schoolofdevops.com/exams/kcna/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
 - [CKAD: Certified Kubernetes Application Developer](https://kubestronaut.schoolofdevops.com/exams/ckad/): hands-on exam, 120 minutes, pass mark 66%. Course: Planned.
-- [CKA: Certified Kubernetes Administrator](https://kubestronaut.schoolofdevops.com/exams/cka/): hands-on exam, 120 minutes, pass mark 66%. Course: In build.
+- [CKA: Certified Kubernetes Administrator](https://kubestronaut.schoolofdevops.com/exams/cka/): hands-on exam, 120 minutes, pass mark 66%. Course: Open.
 - [KCSA: Kubernetes and Cloud Native Security Associate](https://kubestronaut.schoolofdevops.com/exams/kcsa/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
 - [CKS: Certified Kubernetes Security Specialist](https://kubestronaut.schoolofdevops.com/exams/cks/): hands-on exam, 120 minutes, pass mark 67%. Course: Planned.
 - [CKNE: Certified Kubernetes Network Engineer](https://kubestronaut.schoolofdevops.com/exams/ckne/): hands-on exam, 120 minutes, pass mark 67%. Course: Planned.
@@ -34,7 +34,7 @@ Free on this site: lessons, labs and slide decks (CC BY-NC-SA 4.0). Paid, on Ude
 - [CNPE: Certified Cloud Native Platform Engineer](https://kubestronaut.schoolofdevops.com/exams/cnpe/): hands-on exam, 120 minutes, pass mark 64%. Course: Planned.
 
 ## Live courses
-None yet. The courses are being built in the open.
+- [CKA course](https://kubestronaut.schoolofdevops.com/cka/)
 
 ## Programs
 ### Kubestronaut
@@ -69,7 +69,7 @@ hands-on exam, 120 minutes, pass mark 66%. Counts for: Kubestronaut, Golden Kube
 Curriculum source: https://raw.githubusercontent.com/cncf/curriculum/main/CKAD_Curriculum_v1.37.pdf (checked 8 December 2026). Curriculum (c) Cloud Native Computing Foundation, CC BY 4.0.
 
 ### CKA: Certified Kubernetes Administrator
-hands-on exam, 120 minutes, pass mark 66%. Counts for: Kubestronaut, Golden Kubestronaut. Course status: In build.
+hands-on exam, 120 minutes, pass mark 66%. Counts for: Kubestronaut, Golden Kubestronaut. Course status: Open.
 - Storage (10%): Implement storage classes and dynamic volume provisioning; Configure volume types, access modes and reclaim policies; Manage persistent volumes and persistent volume claims
 - Workloads and Scheduling (15%): Understand application deployments and how to perform rolling update and rollbacks; Use ConfigMaps and Secrets to configure applications; Configure workload autoscaling; Understand the primitives used to create robust, self-healing, application deployments; Configure Pod admission and scheduling (limits, node affinity, etc.)
 - Servicing and Networking (20%): Understand connectivity between Pods; Define and enforce Network Policies; Use ClusterIP, NodePort, LoadBalancer service types and endpoints; Use the Gateway API to manage Ingress traffic; Know how to use Ingress controllers and Ingress resources; Understand and use CoreDNS

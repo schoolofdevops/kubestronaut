@@ -17,7 +17,7 @@ Free on this site: lessons, labs and slide decks (CC BY-NC-SA 4.0). Paid, on Ude
 ## Exams
 - [KCNA: Kubernetes and Cloud Native Associate](https://kubestronaut.schoolofdevops.com/exams/kcna/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
 - [CKAD: Certified Kubernetes Application Developer](https://kubestronaut.schoolofdevops.com/exams/ckad/): hands-on exam, 120 minutes, pass mark 66%. Course: Planned.
-- [CKA: Certified Kubernetes Administrator](https://kubestronaut.schoolofdevops.com/exams/cka/): hands-on exam, 120 minutes, pass mark 66%. Course: In build.
+- [CKA: Certified Kubernetes Administrator](https://kubestronaut.schoolofdevops.com/exams/cka/): hands-on exam, 120 minutes, pass mark 66%. Course: Open.
 - [KCSA: Kubernetes and Cloud Native Security Associate](https://kubestronaut.schoolofdevops.com/exams/kcsa/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
 - [CKS: Certified Kubernetes Security Specialist](https://kubestronaut.schoolofdevops.com/exams/cks/): hands-on exam, 120 minutes, pass mark 67%. Course: Planned.
 - [CKNE: Certified Kubernetes Network Engineer](https://kubestronaut.schoolofdevops.com/exams/ckne/): hands-on exam, 120 minutes, pass mark 67%. Course: Planned.
@@ -34,4 +34,4 @@ Free on this site: lessons, labs and slide decks (CC BY-NC-SA 4.0). Paid, on Ude
 - [CNPE: Certified Cloud Native Platform Engineer](https://kubestronaut.schoolofdevops.com/exams/cnpe/): hands-on exam, 120 minutes, pass mark 64%. Course: Planned.
 
 ## Live courses
-None yet. The courses are being built in the open.
+- [CKA course](https://kubestronaut.schoolofdevops.com/cka/)

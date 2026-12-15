@@ -3,3 +3,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://kubestronaut.schoolofdevops.com/sitemap.xml
+Sitemap: https://kubestronaut.schoolofdevops.com/cka/sitemap.xml
