@@ -1,0 +1,231 @@
+{
+  "course": "603-cka",
+  "udemy": "https://www.udemy.com/user/gourav-shah-3/",
+  "topics": {
+    "deployments-rollouts": {
+      "week": 1,
+      "module": "m2",
+      "title": "Deployments, rollouts and rollbacks",
+      "lecture": {
+        "title": "Deployments, rollouts and rollbacks",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "self-healing": {
+      "week": 1,
+      "module": "m3",
+      "title": "Self-healing workloads",
+      "lecture": {
+        "title": "Self-healing workloads",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "config-secrets": {
+      "week": 1,
+      "module": "m4",
+      "title": "ConfigMaps and Secrets",
+      "lecture": {
+        "title": "ConfigMaps and Secrets",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "autoscaling": {
+      "week": 1,
+      "module": "m5",
+      "title": "Autoscaling workloads",
+      "lecture": {
+        "title": "Autoscaling workloads",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "scheduling-admission": {
+      "week": 2,
+      "module": "m6",
+      "title": "Resources, admission and scheduling",
+      "lecture": {
+        "title": "Resources, admission and scheduling",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "pod-connectivity": {
+      "week": 2,
+      "module": "m7",
+      "title": "Services, pod networking and DNS",
+      "lecture": {
+        "title": "Services, pod networking and DNS",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "services": {
+      "week": 2,
+      "module": "m7",
+      "title": "Services, pod networking and DNS",
+      "lecture": {
+        "title": "Services, pod networking and DNS",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "coredns": {
+      "week": 2,
+      "module": "m7",
+      "title": "Services, pod networking and DNS",
+      "lecture": {
+        "title": "Services, pod networking and DNS",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "ingress": {
+      "week": 2,
+      "module": "m9",
+      "title": "Ingress",
+      "lecture": {
+        "title": "Ingress",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "gateway-api": {
+      "week": 3,
+      "module": "m10",
+      "title": "Gateway API",
+      "lecture": {
+        "title": "Gateway API",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "network-policy": {
+      "week": 3,
+      "module": "m11",
+      "title": "Network Policies",
+      "lecture": {
+        "title": "Network Policies",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "storage-provisioning": {
+      "week": 4,
+      "module": "m14",
+      "title": "Storage",
+      "lecture": {
+        "title": "Storage",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "persistent-volumes": {
+      "week": 4,
+      "module": "m14",
+      "title": "Storage",
+      "lecture": {
+        "title": "Storage",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "rbac": {
+      "week": 4,
+      "module": "m16",
+      "title": "RBAC",
+      "lecture": {
+        "title": "RBAC",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "helm-kustomize": {
+      "week": 5,
+      "module": "m18",
+      "title": "Helm and Kustomize",
+      "lecture": {
+        "title": "Helm and Kustomize",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "crds-operators": {
+      "week": 4,
+      "module": "m17",
+      "title": "CRDs and operators",
+      "lecture": {
+        "title": "CRDs and operators",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "cni-extension-interfaces": {
+      "week": 5,
+      "module": "m20",
+      "title": "CNI and the extension interfaces",
+      "lecture": {
+        "title": "CNI and the extension interfaces",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "cluster-install": {
+      "week": 5,
+      "module": "m19",
+      "title": "Build a cluster with kubeadm",
+      "lecture": {
+        "title": "Build a cluster with kubeadm",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "cluster-lifecycle": {
+      "week": 5,
+      "module": "m21",
+      "title": "Upgrade a cluster and back up etcd",
+      "lecture": {
+        "title": "Upgrade a cluster and back up etcd",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "ha-control-plane": {
+      "week": 6,
+      "module": "m22",
+      "title": "Highly available control plane",
+      "lecture": {
+        "title": "Highly available control plane",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "resource-monitoring": {
+      "week": 3,
+      "module": "m13",
+      "title": "Logs, events and resource usage",
+      "lecture": {
+        "title": "Logs, events and resource usage",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "container-logs": {
+      "week": 3,
+      "module": "m13",
+      "title": "Logs, events and resource usage",
+      "lecture": {
+        "title": "Logs, events and resource usage",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "troubleshoot-nodes": {
+      "week": 6,
+      "module": "m23",
+      "title": "Troubleshooting nodes",
+      "lecture": {
+        "title": "Troubleshooting nodes",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "troubleshoot-components": {
+      "week": 6,
+      "module": "m25",
+      "title": "Troubleshooting the control plane",
+      "lecture": {
+        "title": "Troubleshooting the control plane",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    },
+    "troubleshoot-services": {
+      "week": 2,
+      "module": "m8",
+      "title": "Troubleshooting Services and DNS",
+      "lecture": {
+        "title": "Troubleshooting Services and DNS",
+        "url": "https://www.udemy.com/user/gourav-shah-3/"
+      }
+    }
+  }
+}
