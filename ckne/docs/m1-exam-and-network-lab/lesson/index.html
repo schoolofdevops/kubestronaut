@@ -1,0 +1,183 @@
+<!doctype html><html lang=en dir=ltr class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-m1-exam-and-network-lab/lesson" data-has-hydrated=false><head><meta charset=UTF-8><meta name=generator content="Docusaurus v3.10.1"><title data-rh=true>Lesson: The CKNE exam and the network lab | Certified Kubernetes Network Engineer (CKNE) in 10 Weeks</title><meta data-rh=true name=viewport content="width=device-width, initial-scale=1.0"/><meta data-rh=true name=twitter:card content=summary_large_image /><meta data-rh=true property=og:url content=https://kubestronaut.schoolofdevops.com/ckne/docs/m1-exam-and-network-lab/lesson /><meta data-rh=true property=og:locale content=en /><meta data-rh=true name=docusaurus_locale content=en /><meta data-rh=true name=docsearch:language content=en /><meta data-rh=true name=docusaurus_version content=current /><meta data-rh=true name=docusaurus_tag content=docs-default-current /><meta data-rh=true name=docsearch:version content=current /><meta data-rh=true name=docsearch:docusaurus_tag content=docs-default-current /><meta data-rh=true property=og:title content="Lesson: The CKNE exam and the network lab | Certified Kubernetes Network Engineer (CKNE) in 10 Weeks"/><meta data-rh=true name=description content="The CKNE exam and the network lab (lesson)"/><meta data-rh=true property=og:description content="The CKNE exam and the network lab (lesson)"/><meta data-rh=true name=robots content="noindex, nofollow"/><link data-rh=true rel=icon href=/ckne/img/favicon.ico /><link data-rh=true rel=canonical href=https://kubestronaut.schoolofdevops.com/ckne/docs/m1-exam-and-network-lab/lesson /><link data-rh=true rel=alternate href=https://kubestronaut.schoolofdevops.com/ckne/docs/m1-exam-and-network-lab/lesson hreflang=en /><link data-rh=true rel=alternate href=https://kubestronaut.schoolofdevops.com/ckne/docs/m1-exam-and-network-lab/lesson hreflang=x-default /><link rel=stylesheet href=/ckne/assets/css/styles.85ab275e.css /><script src=/ckne/assets/js/runtime~main.2aeb92f6.js defer></script><script src=/ckne/assets/js/main.95999c78.js defer></script></head><body><svg style="display: none;"><defs>
+<symbol id=theme-svg-external-link viewBox="0 0 24 24"><path fill=currentColor d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme-150")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||"light"),document.documentElement.setAttribute("data-theme-choice",t||"light")}(),function(){try{for(var[t,e]of new URLSearchParams(window.location.search).entries())if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id=__docusaurus><div role=region aria-label="Skip to main content"><a class=skipToContent_fXgn href=#__docusaurus_skipToContent_fallback>Skip to main content</a></div><nav aria-label=Main class="theme-layout-navbar navbar navbar--fixed-top"><div class=navbar__inner><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded=false class="navbar__toggle clean-btn" type=button><svg width=30 height=30 viewBox="0 0 30 30" aria-hidden=true><path stroke=currentColor stroke-linecap=round stroke-miterlimit=10 stroke-width=2 d="M4 7h22M4 15h22M4 23h22"/></svg></button><a class=navbar__brand href=/ckne/><b class="navbar__title text--truncate">Certified Kubernetes Network Engineer (CKNE) in 10 Weeks</b></a><a class="navbar__item navbar__link" href=/ckne/docs/intro>Course</a><a href=https://kubestronaut.schoolofdevops.com/ target=_self rel="noopener noreferrer" class="navbar__item navbar__link">All courses<svg width=13.5 height=13.5 aria-label="(opens in new tab)" class=iconExternalLink_nPIU><use href=#theme-svg-external-link /></svg></a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><a href=https://github.com/schoolofdevops/606-ckne target=_blank rel="noopener noreferrer" class="navbar__item navbar__link">GitHub<svg width=13.5 height=13.5 aria-label="(opens in new tab)" class=iconExternalLink_nPIU><use href=#theme-svg-external-link /></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type=button disabled title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill=currentColor d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill=currentColor d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"/></svg><svg viewBox="0 0 24 24" width=24 height=24 aria-hidden=true class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill=currentColor d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"/></svg></button></div><div class=navbarSearchContainer_Bca1></div></div></div><div role=presentation class=navbar-sidebar__backdrop></div></nav><div id=__docusaurus_skipToContent_fallback class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class=docsWrapper_hBAB><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type=button></button><div class=docRoot_UBD9><main class="docMainContainer_TBSr docMainContainerEnhanced_lQrH"><div class="container padding-top--md padding-bottom--lg"><div class=row><div class="col docItemCol_VOVn"><div class="theme-admonition theme-admonition-caution admonition_xJq3 alert alert--warning theme-unlisted-banner"><div class=admonitionHeading_Gvgb><span class=admonitionIcon_Rf37><svg viewBox="0 0 16 16"><path fill-rule=evenodd d="M8.893 1.5c-.183-.31-.52-.5-.887-.5s-.703.19-.886.5L.138 13.499a.98.98 0 0 0 0 1.001c.193.31.53.501.886.501h13.964c.367 0 .704-.19.877-.5a1.03 1.03 0 0 0 .01-1.002L8.893 1.5zm.133 11.497H6.987v-2.003h2.039v2.003zm0-3.004H6.987V5.987h2.039v4.006z"/></svg></span>Unlisted page</div><div class=admonitionContent_BuS1>This page is unlisted. Search engines will not index it, and only users having a direct link can access it.</div></div><div class=docItemContainer_Djhp><article><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type=button class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>The CKNE exam and the network lab</h1></header>
+<p><strong>Stage:</strong> Shu</p>
+<p><em>This lesson is not written yet. <code>course-authoring</code> writes it for M1 · The CKNE exam and the network lab.</em></p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=what-youll-learn>What you'll learn<a href=#what-youll-learn class=hash-link aria-label="Direct link to What you'll learn" title="Direct link to What you'll learn" translate=no>​</a></h2>
+<ul>
+<li class="">Build the practice cluster and prove that Cilium, Istio and the observability UIs are healthy.</li>
+<li class="">Set up the shell for speed: the <code>k</code> alias, completion, and moving between hosts and contexts.</li>
+<li class="">Find a field fast in the three allowed documentation sites and with <code>kubectl explain</code>.</li>
+<li class="">Apply the four-step troubleshooting method (state, events and logs, routing, verify) to one broken connection.</li>
+</ul>
+<p>The text below holds the exam facts for the CKNE: format, results, the practice simulator, your computer and room,
+the identity document, booking, check-in, the exam desktop and the allowed documents. Read it all once. Then read the advice after it.</p>
+<header><h1>The CKNE exam: environment and exam-day facts</h1></header>
+<p>Facts were read from the official Linux Foundation pages on 2026-12-25. Each section names its source. The
+Linux Foundation changes these pages often, so check them again in the week before your exam. A line marked
+"(unverified)" was not confirmed on an official page.</p>
+<p>Short forms used for sources:</p>
+<ul>
+<li class="">Docs: <a href=https://docs.linuxfoundation.org/tc-docs/certification/ target=_blank rel="noopener noreferrer" class="">https://docs.linuxfoundation.org/tc-docs/certification/</a></li>
+<li class="">Exam page: <a href=https://training.linuxfoundation.org/certification/certified-kubernetes-network-engineer-ckne/ target=_blank rel="noopener noreferrer" class="">https://training.linuxfoundation.org/certification/certified-kubernetes-network-engineer-ckne/</a></li>
+</ul>
+<p>The booking, check-in and session rules below come from the candidate handbook, which is written for every
+hands-on exam of the Linux Foundation and does not name single exams. The CKNE pages link to it.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=format>Format<a href=#format class=hash-link aria-label="Direct link to Format" title="Direct link to Format" translate=no>​</a></h2>
+<ul>
+<li class="">Online, proctored, hands-on. 2 hours. 15 to 20 tasks solved on the Linux command line.</li>
+<li class="">Pass mark: 67%.</li>
+<li class="">The exam environment runs Kubernetes v1.37 (as stated on 2026-12-25). The page says the environment follows the
+newest Kubernetes minor version about 4 to 8 weeks after its release.</li>
+<li class="">Tasks are in English only.</li>
+<li class="">The timer starts after the short tour of the exam interface.</li>
+<li class="">The official pages do not say whether partial credit is given for a task.</li>
+</ul>
+<p>Sources: Docs <code>important-instructions-ckne</code>, Docs <code>frequently-asked-questions-ckne</code>,
+Docs <code>lf-handbook2/exam-user-interface/examui-performance-based-exams</code>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=booking-and-scheduling>Booking and scheduling<a href=#booking-and-scheduling class=hash-link aria-label="Direct link to Booking and scheduling" title="Direct link to Booking and scheduling" translate=no>​</a></h2>
+<ul>
+<li class="">After you register you have 12 months to schedule and take the exam, including the retake if you are eligible
+for one.</li>
+<li class="">Slots are offered up to 90 days ahead. The earliest slot is the following day.</li>
+<li class="">You can reschedule or cancel until 24 hours before the start. Inside the last 24 hours you cannot.</li>
+<li class="">Start no later than 30 minutes after the scheduled time. After that you are marked as a no-show.</li>
+<li class="">A no-show loses the fee and is not eligible for the retake.</li>
+</ul>
+<p>Sources: Docs <code>lf-handbook2/scheduling-or-rescheduling-an-exam</code>, Docs <code>lf-handbook2/exam-registration</code>,
+Docs <code>lf-handbook2/taking-the-exam</code>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=attempts-and-retake>Attempts and retake<a href=#attempts-and-retake class=hash-link aria-label="Direct link to Attempts and retake" title="Direct link to Attempts and retake" translate=no>​</a></h2>
+<ul>
+<li class="">The CKNE page on common questions says a retake is offered, "when eligible", to those who do not pass the first
+time. It does not state the number of attempts.</li>
+<li class="">The official pages do not state a waiting time between attempts.</li>
+</ul>
+<p>Sources: Docs <code>frequently-asked-questions-ckne</code>, Docs <code>lf-handbook2/scheduling-or-rescheduling-an-exam</code>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=results-validity-and-renewal>Results, validity and renewal<a href=#results-validity-and-renewal class=hash-link aria-label="Direct link to Results, validity and renewal" title="Direct link to Results, validity and renewal" translate=no>​</a></h2>
+<ul>
+<li class="">The score report arrives by email within 24 hours of finishing.</li>
+<li class="">The certification is valid for 2 years. You renew by passing the exam again before it expires; the renewed
+certification runs 2 years from the pass date.</li>
+</ul>
+<p>Source: Docs <code>frequently-asked-questions-ckne</code>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=practice-simulator>Practice simulator<a href=#practice-simulator class=hash-link aria-label="Direct link to Practice simulator" title="Direct link to Practice simulator" translate=no>​</a></h2>
+<ul>
+<li class="">Registration includes a killer.sh exam simulator: two attempts, each with 36 hours of access from activation.</li>
+<li class="">The link is in the "Preparing for the Exam" section of the exam preparation checklist in your portal.</li>
+</ul>
+<p>Source: Docs <code>frequently-asked-questions-ckne</code>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=your-computer-and-room>Your computer and room<a href=#your-computer-and-room class=hash-link aria-label="Direct link to Your computer and room" title="Direct link to Your computer and room" translate=no>​</a></h2>
+<ul>
+<li class="">One active monitor; two monitors are not supported. Recommended: a 15 inch screen or larger, 1080p.</li>
+<li class="">A microphone, and a webcam you can move to show the room.</li>
+<li class="">A virtual machine is not allowed, even if the system check passes.</li>
+<li class="">Avoid a work computer: its security software can block the PSI Secure Browser. You need the rights to install
+applications and to end system processes.</li>
+<li class="">No other application or browser window may run during the exam.</li>
+<li class="">Room: private, quiet, well lit, door closed, a clear desk, nothing on the walls except decoration, no bright
+light or window behind you. You stay in the camera frame.</li>
+<li class="">Run the PSI system check before exam day: <a href=https://syscheck.bridge.psiexams.com/ target=_blank rel="noopener noreferrer" class="">https://syscheck.bridge.psiexams.com/</a></li>
+</ul>
+<p>Sources: Docs <code>important-instructions-ckne</code>, Docs <code>frequently-asked-questions-ckne</code>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=identity-document>Identity document<a href=#identity-document class=hash-link aria-label="Direct link to Identity document" title="Direct link to Identity document" translate=no>​</a></h2>
+<ul>
+<li class="">A valid, unexpired, original government-issued ID. Photocopies and electronic copies are not accepted.</li>
+<li class="">It must show your name, photo and signature. A government-issued biometric ID without a signature is accepted.</li>
+<li class="">The first and last name must exactly match the verified name in your exam checklist.</li>
+</ul>
+<p>Source: Docs <code>important-instructions-ckne</code>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=check-in>Check-in<a href=#check-in class=hash-link aria-label="Direct link to Check-in" title="Direct link to Check-in" translate=no>​</a></h2>
+<ul>
+<li class="">The "Take Exam" button becomes active up to 30 minutes before your start time.</li>
+<li class="">You do a self check-in in the PSI Secure Browser. A Check-In Specialist then reviews what you sent and asks for
+a live scan of the room and desk.</li>
+<li class="">Use the live chat button for technical support during check-in.</li>
+</ul>
+<p>Source: Docs <code>lf-handbook2/taking-the-exam</code>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=if-the-connection-or-the-session-fails>If the connection or the session fails<a href=#if-the-connection-or-the-session-fails class=hash-link aria-label="Direct link to If the connection or the session fails" title="Direct link to If the connection or the session fails" translate=no>​</a></h2>
+<ul>
+<li class="">The timer does not pause after a disconnect, and no time is added back.</li>
+<li class="">Relaunch the exam from the "Access" button in the PSI dashboard, or open the installed PSI Secure Browser
+application.</li>
+<li class="">If the remote desktop does not load, click "Reset Desktop".</li>
+</ul>
+<p>Sources: Docs <code>lf-handbook2/taking-the-exam</code>, Docs <code>lf-handbook2/exam-user-interface/examui-performance-based-exams</code>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=the-exam-desktop>The exam desktop<a href=#the-exam-desktop class=hash-link aria-label="Direct link to The exam desktop" title="Direct link to The exam desktop" translate=no>​</a></h2>
+<ul>
+<li class="">A Linux remote desktop inside the PSI Secure Browser, with a terminal and a Firefox browser.</li>
+<li class="">Each task names a host. An infobox at the start of the task gives the <code>ssh</code> command. Do the task on that host,
+then <code>exit</code> to return to <code>base</code>. Nested SSH is not supported.</li>
+<li class="">Do not reboot <code>base</code>. A reboot does not restart the exam environment.</li>
+<li class=""><code>sudo -i</code> gives elevated rights on any host; <code>sudo</code> works for single commands.</li>
+<li class="">Every task host has <code>kubectl</code> with the <code>k</code> alias and Bash completion, <code>yq</code>, <code>curl</code>, <code>wget</code> and man pages. <code>base</code>
+has none of them.</li>
+<li class="">Terminal copy and paste: Ctrl+Shift+C and Ctrl+Shift+V, or the right-click menu. Other desktop applications use
+Ctrl+C and Ctrl+V.</li>
+<li class="">Ctrl+Alt+W replaces Ctrl+W (Ctrl+W would close the browser tab).</li>
+<li class="">Ctrl+Alt+K locates the cursor.</li>
+<li class="">The INSERT key is disabled. In vi, press <code>i</code> to insert and Esc to leave insert mode.</li>
+<li class="">Some keys of international keyboards may not work; a "Virtual Keyboard" icon on the desktop opens an on-screen
+keyboard.</li>
+<li class="">The "+" and "-" buttons of the PSI Secure Browser toolbar change the font size of the remote desktop. The panel
+with the task text can be resized by dragging its border.</li>
+<li class="">Ctrl+F in Firefox opens "Find in Page".</li>
+</ul>
+<p>Source: Docs <code>important-instructions-ckne</code>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=tools-that-may-appear>Tools that may appear<a href=#tools-that-may-appear class=hash-link aria-label="Direct link to Tools that may appear" title="Direct link to Tools that may appear" translate=no>​</a></h2>
+<p>The instructions page gives these as examples, and says you are not tested on deep, tool-specific knowledge unless
+the domains and competencies name it: Istio, Cilium, Envoy, Gateway API, Hubble, Prometheus, Helm, Jaeger,
+cert-manager.</p>
+<ul>
+<li class="">(unverified) Web UIs such as Prometheus and Jaeger are opened in the desktop browser. This comes from one
+candidate's public account of the beta exam, not from an official page.</li>
+</ul>
+<p>Source: Docs <code>important-instructions-ckne</code>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=allowed-documentation>Allowed documentation<a href=#allowed-documentation class=hash-link aria-label="Direct link to Allowed documentation" title="Direct link to Allowed documentation" translate=no>​</a></h2>
+<p>In the browser inside the exam desktop:</p>
+<ul>
+<li class="">Kubernetes documentation, <a href=https://kubernetes.io/docs/ target=_blank rel="noopener noreferrer" class="">https://kubernetes.io/docs/</a> , and its translations. Its search is allowed; do not open
+a search result that leads outside.</li>
+<li class="">Kubernetes blog, <a href=https://kubernetes.io/blog/ target=_blank rel="noopener noreferrer" class="">https://kubernetes.io/blog/</a></li>
+<li class="">Cilium documentation, <a href=https://docs.cilium.io/ target=_blank rel="noopener noreferrer" class="">https://docs.cilium.io/</a></li>
+<li class="">Istio documentation, <a href=https://istio.io/latest/docs/ target=_blank rel="noopener noreferrer" class="">https://istio.io/latest/docs/</a></li>
+<li class="">Documentation linked in the "Quick Reference" box of a task.</li>
+</ul>
+<p>Also allowed: documents installed by the distribution (<code>/usr/share</code> and below) and packages of the distribution.</p>
+<p>The Gateway API site, the Helm documentation and the cert-manager documentation are not in the list. Expect them
+only when a task links them in its Quick Reference box.</p>
+<p>Source: Docs <code>certification-resources-allowed</code>.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=booking-attempts-and-check-in>Booking, attempts and check-in<a href=#booking-attempts-and-check-in class=hash-link aria-label="Direct link to Booking, attempts and check-in" title="Direct link to Booking, attempts and check-in" translate=no>​</a></h2>
+<p>The text above also holds the booking rules, the retake rule, the check-in steps and what to do if the session
+fails. The official pages do not state the number of attempts for the CKNE: they say a retake is offered "when
+eligible". Read the retake terms on your own order before you book.</p>
+<ul>
+<li class="">Tactic: Book a slot early in the 12 months, so that a retake, if you get one, still fits inside them.</li>
+<li class="">Tactic: Sit in the room 30 minutes before the start. The check-in takes time and the start window is short.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=time-per-task>Time per task<a href=#time-per-task class=hash-link aria-label="Direct link to Time per task" title="Direct link to Time per task" translate=no>​</a></h2>
+<p>The exam has 15 to 20 tasks and lasts 120 minutes. That gives 120 / 20 = 6 minutes a task at the most tasks, and
+120 / 15 = 8 minutes a task at the fewest.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=documentation-what-to-look-up-and-what-to-know>Documentation: what to look up and what to know<a href=#documentation-what-to-look-up-and-what-to-know class=hash-link aria-label="Direct link to Documentation: what to look up and what to know" title="Direct link to Documentation: what to look up and what to know" translate=no>​</a></h2>
+<p>The allowed list above holds the Kubernetes docs, the Cilium docs and the Istio docs. The Gateway API site, the
+Helm docs and the cert-manager docs are not on it. A task may link one of them in its Quick Reference box.
+Do not count on that.</p>
+<ul>
+<li class="">Study advice: Practise Gateway API, Helm and cert-manager from memory. Use <code>kubectl explain</code> to check a field name.
+For example: <code>kubectl explain httproute.spec.rules</code>.</li>
+<li class="">Study advice: Learn where the Cilium and Istio pages for your topics sit. The labs of this course make you look
+up a named field in each site.</li>
+<li class="">Study advice: Use the docs to confirm a value. Do not use them to learn a topic for the first time.</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id=advice-for-this-course>Advice for this course<a href=#advice-for-this-course class=hash-link aria-label="Direct link to Advice for this course" title="Direct link to Advice for this course" translate=no>​</a></h2>
+<p>These lines are advice from this course. They are not rules of the exam.</p>
+<ul>
+<li class="">Tactic: Read each task to the end before you type. Note the host name and the namespace.</li>
+<li class="">Tactic: Do the easy tasks first. Flag a hard task and come back to it.</li>
+<li class="">Tactic: Use the four steps of the troubleshooting method in order: state, events and logs, routing, verify.</li>
+<li class="">Tactic: After each task, test from the client side with one command before you move on.</li>
+<li class="">Tactic: Use <code>kubectl ... --dry-run=client -o yaml</code> when you need a manifest. It is faster than typing YAML.</li>
+<li class="">Study advice: Practise on the same setup every day: the <code>k</code> alias, completion, <code>vim</code> and <code>ssh</code> to a host and back.</li>
+<li class="">Study advice: Time yourself on every drill. Timed practice is the main way to get faster.</li>
+</ul>
+<p>The course teaches what the published curriculum covers. It does not say what any exam will ask.</div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href=#what-youll-learn class="table-of-contents__link toc-highlight">What you'll learn</a><li><a href=#format class="table-of-contents__link toc-highlight">Format</a><li><a href=#booking-and-scheduling class="table-of-contents__link toc-highlight">Booking and scheduling</a><li><a href=#attempts-and-retake class="table-of-contents__link toc-highlight">Attempts and retake</a><li><a href=#results-validity-and-renewal class="table-of-contents__link toc-highlight">Results, validity and renewal</a><li><a href=#practice-simulator class="table-of-contents__link toc-highlight">Practice simulator</a><li><a href=#your-computer-and-room class="table-of-contents__link toc-highlight">Your computer and room</a><li><a href=#identity-document class="table-of-contents__link toc-highlight">Identity document</a><li><a href=#check-in class="table-of-contents__link toc-highlight">Check-in</a><li><a href=#if-the-connection-or-the-session-fails class="table-of-contents__link toc-highlight">If the connection or the session fails</a><li><a href=#the-exam-desktop class="table-of-contents__link toc-highlight">The exam desktop</a><li><a href=#tools-that-may-appear class="table-of-contents__link toc-highlight">Tools that may appear</a><li><a href=#allowed-documentation class="table-of-contents__link toc-highlight">Allowed documentation</a><li><a href=#booking-attempts-and-check-in class="table-of-contents__link toc-highlight">Booking, attempts and check-in</a><li><a href=#time-per-task class="table-of-contents__link toc-highlight">Time per task</a><li><a href=#documentation-what-to-look-up-and-what-to-know class="table-of-contents__link toc-highlight">Documentation: what to look up and what to know</a><li><a href=#advice-for-this-course class="table-of-contents__link toc-highlight">Advice for this course</a></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class=footer__title>Course</div><ul class="footer__items clean-list"><li class=footer__item><a class=footer__link-item href=/ckne/docs/intro>Introduction</a><li class=footer__item><a href=https://kubestronaut.schoolofdevops.com/ target=_self rel="noopener noreferrer" class=footer__link-item>All courses<svg width=13.5 height=13.5 aria-label="(opens in new tab)" class=iconExternalLink_nPIU><use href=#theme-svg-external-link /></svg></a></ul></div><div class="theme-layout-footer-column col footer__col"><div class=footer__title>Certified Kubernetes Network Engineer (CKNE) in 10 Weeks</div><ul class="footer__items clean-list"><li class=footer__item><a href=https://UDEMY_URL_TBD target=_blank rel="noopener noreferrer" class=footer__link-item>The full course on Udemy<svg width=13.5 height=13.5 aria-label="(opens in new tab)" class=iconExternalLink_nPIU><use href=#theme-svg-external-link /></svg></a></ul></div><div class="theme-layout-footer-column col footer__col"><div class=footer__title>School of DevOps</div><ul class="footer__items clean-list"><li class=footer__item><a href=https://github.com/schoolofdevops target=_blank rel="noopener noreferrer" class=footer__link-item>GitHub<svg width=13.5 height=13.5 aria-label="(opens in new tab)" class=iconExternalLink_nPIU><use href=#theme-svg-external-link /></svg></a></ul></div></div><div class="footer__bottom text--center"><div class=footer__copyright>(c) School of DevOps. Licensed under CC BY-NC-SA 4.0: share and adapt with credit, not for commercial use, under the same licence. Copyright © 2026 School of DevOps. Built with Docusaurus.</div></div></div></footer></div></body>
