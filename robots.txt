@@ -4,3 +4,5 @@ Allow: /
 
 Sitemap: https://kubestronaut.schoolofdevops.com/sitemap.xml
 Sitemap: https://kubestronaut.schoolofdevops.com/cka/sitemap.xml
+Sitemap: https://kubestronaut.schoolofdevops.com/cks/sitemap.xml
+Sitemap: https://kubestronaut.schoolofdevops.com/ckne/sitemap.xml

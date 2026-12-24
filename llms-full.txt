@@ -19,8 +19,8 @@ Free on this site: lessons, labs and slide decks (CC BY-NC-SA 4.0). Paid, on Ude
 - [CKAD: Certified Kubernetes Application Developer](https://kubestronaut.schoolofdevops.com/exams/ckad/): hands-on exam, 120 minutes, pass mark 66%. Course: Planned.
 - [CKA: Certified Kubernetes Administrator](https://kubestronaut.schoolofdevops.com/exams/cka/): hands-on exam, 120 minutes, pass mark 66%. Course: Open.
 - [KCSA: Kubernetes and Cloud Native Security Associate](https://kubestronaut.schoolofdevops.com/exams/kcsa/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
-- [CKS: Certified Kubernetes Security Specialist](https://kubestronaut.schoolofdevops.com/exams/cks/): hands-on exam, 120 minutes, pass mark 67%. Course: In build.
-- [CKNE: Certified Kubernetes Network Engineer](https://kubestronaut.schoolofdevops.com/exams/ckne/): hands-on exam, 120 minutes, pass mark 67%. Course: In build.
+- [CKS: Certified Kubernetes Security Specialist](https://kubestronaut.schoolofdevops.com/exams/cks/): hands-on exam, 120 minutes, pass mark 67%. Course: Open.
+- [CKNE: Certified Kubernetes Network Engineer](https://kubestronaut.schoolofdevops.com/exams/ckne/): hands-on exam, 120 minutes, pass mark 67%. Course: Open.
 - [LFCS: Linux Foundation Certified System Administrator](https://kubestronaut.schoolofdevops.com/exams/lfcs/): hands-on exam, 120 minutes, pass mark 67%. Course: Planned.
 - [PCA: Prometheus Certified Associate](https://kubestronaut.schoolofdevops.com/exams/pca/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
 - [OTCA: OpenTelemetry Certified Associate](https://kubestronaut.schoolofdevops.com/exams/otca/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
@@ -35,6 +35,8 @@ Free on this site: lessons, labs and slide decks (CC BY-NC-SA 4.0). Paid, on Ude
 
 ## Live courses
 - [CKA course](https://kubestronaut.schoolofdevops.com/cka/)
+- [CKS course](https://kubestronaut.schoolofdevops.com/cks/)
+- [CKNE course](https://kubestronaut.schoolofdevops.com/ckne/)
 
 ## Programs
 ### Kubestronaut
@@ -88,7 +90,7 @@ multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Counts for: Kubes
 Curriculum source: https://raw.githubusercontent.com/cncf/curriculum/main/KCSA%20Curriculum.pdf (checked 8 December 2026). Curriculum (c) Cloud Native Computing Foundation, CC BY 4.0.
 
 ### CKS: Certified Kubernetes Security Specialist
-hands-on exam, 120 minutes, pass mark 67%. Counts for: Kubestronaut, Golden Kubestronaut. Course status: In build.
+hands-on exam, 120 minutes, pass mark 67%. Counts for: Kubestronaut, Golden Kubestronaut. Course status: Open.
 - Cluster Setup (15%): Use Network security policies to restrict cluster level access; Use CIS benchmark to review the security configuration of Kubernetes components (etcd, kubelet, kubedns, kubeapi); Properly set up Ingress objects with TLS; Protect node metadata and endpoints; Verify platform binaries before deploying
 - Cluster Hardening (15%): Use Role Based Access Controls to minimize exposure; Exercise caution in using service accounts e.g. disable defaults, minimize permissions on newly created ones; Restrict access to Kubernetes API; Upgrade Kubernetes to avoid vulnerabilities
 - System Hardening (10%): Minimize host OS footprint (reduce attack surface); Using least-privilege identity and access management; Minimize external access to the network; Appropriately use kernel hardening tools such as AppArmor, seccomp
@@ -98,7 +100,7 @@ hands-on exam, 120 minutes, pass mark 67%. Counts for: Kubestronaut, Golden Kube
 Curriculum source: https://raw.githubusercontent.com/cncf/curriculum/main/CKS_Curriculum%20v1.37.pdf (checked 8 December 2026). Curriculum (c) Cloud Native Computing Foundation, CC BY 4.0.
 
 ### CKNE: Certified Kubernetes Network Engineer
-hands-on exam, 120 minutes, pass mark 67%. Counts for: Kubestronaut, Golden Kubestronaut. Course status: In build.
+hands-on exam, 120 minutes, pass mark 67%. Counts for: Kubestronaut, Golden Kubestronaut. Course status: Open.
 - Core Infrastructure and CNI (15%): Installing and Configuring CNI Plugins; Managing IPAM and Pod CIDR Allocation; Using Linux Tools (iptables, ip, tcpdump) for Packet-level Issues; Troubleshooting Pod Connectivity (DNS, pod-to-pod); Configuring Multi-interface Pods
 - Advanced Traffic Management (20%): Optimizing LLM Traffic; Implementing Routing to Expose Networks; Configuring Egress Gateways for Cluster Exit Traffic; Implementing Cross Cluster Service Discovery and Load Balancing
 - Network Security and Policy (25%): Securing Traffic with Network Policies; Implementing Node and Pod Level Encryption; Managing TLS Certificates for Gateway API; Implementing Pod-level Authentication and Authorization

@@ -19,8 +19,8 @@ Free on this site: lessons, labs and slide decks (CC BY-NC-SA 4.0). Paid, on Ude
 - [CKAD: Certified Kubernetes Application Developer](https://kubestronaut.schoolofdevops.com/exams/ckad/): hands-on exam, 120 minutes, pass mark 66%. Course: Planned.
 - [CKA: Certified Kubernetes Administrator](https://kubestronaut.schoolofdevops.com/exams/cka/): hands-on exam, 120 minutes, pass mark 66%. Course: Open.
 - [KCSA: Kubernetes and Cloud Native Security Associate](https://kubestronaut.schoolofdevops.com/exams/kcsa/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
-- [CKS: Certified Kubernetes Security Specialist](https://kubestronaut.schoolofdevops.com/exams/cks/): hands-on exam, 120 minutes, pass mark 67%. Course: In build.
-- [CKNE: Certified Kubernetes Network Engineer](https://kubestronaut.schoolofdevops.com/exams/ckne/): hands-on exam, 120 minutes, pass mark 67%. Course: In build.
+- [CKS: Certified Kubernetes Security Specialist](https://kubestronaut.schoolofdevops.com/exams/cks/): hands-on exam, 120 minutes, pass mark 67%. Course: Open.
+- [CKNE: Certified Kubernetes Network Engineer](https://kubestronaut.schoolofdevops.com/exams/ckne/): hands-on exam, 120 minutes, pass mark 67%. Course: Open.
 - [LFCS: Linux Foundation Certified System Administrator](https://kubestronaut.schoolofdevops.com/exams/lfcs/): hands-on exam, 120 minutes, pass mark 67%. Course: Planned.
 - [PCA: Prometheus Certified Associate](https://kubestronaut.schoolofdevops.com/exams/pca/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
 - [OTCA: OpenTelemetry Certified Associate](https://kubestronaut.schoolofdevops.com/exams/otca/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
@@ -35,3 +35,5 @@ Free on this site: lessons, labs and slide decks (CC BY-NC-SA 4.0). Paid, on Ude
 
 ## Live courses
 - [CKA course](https://kubestronaut.schoolofdevops.com/cka/)
+- [CKS course](https://kubestronaut.schoolofdevops.com/cks/)
+- [CKNE course](https://kubestronaut.schoolofdevops.com/ckne/)
