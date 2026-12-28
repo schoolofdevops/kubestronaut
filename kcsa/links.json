@@ -1,0 +1,168 @@
+{
+  "course": "604-kcsa",
+  "udemy": null,
+  "topics": {
+    "cloud-native-security": {
+      "week": 1,
+      "module": "m2",
+      "title": "Cloud native security: the 4Cs and shared responsibility",
+      "lecture": {
+        "title": "Cloud native security: the 4Cs and shared responsibility",
+        "url": null
+      }
+    },
+    "control-plane-security": {
+      "week": 1,
+      "module": "m4",
+      "title": "Control plane security: API server, etcd, controllers, scheduler",
+      "lecture": {
+        "title": "Control plane security: API server, etcd, controllers, scheduler",
+        "url": null
+      }
+    },
+    "node-component-security": {
+      "week": 1,
+      "module": "m5",
+      "title": "Node security: kubelet, runtime, kube-proxy, Pods and clients",
+      "lecture": {
+        "title": "Node security: kubelet, runtime, kube-proxy, Pods and clients",
+        "url": null
+      }
+    },
+    "threat-model": {
+      "week": 2,
+      "module": "m11",
+      "title": "Threat model 1: trust boundaries, STRIDE, network, sensitive data",
+      "lecture": {
+        "title": "Threat model 1: trust boundaries, STRIDE, network, sensitive data",
+        "url": null
+      }
+    },
+    "pki-connectivity": {
+      "week": 3,
+      "module": "m14",
+      "title": "Admission control, PKI and connectivity",
+      "lecture": {
+        "title": "Admission control, PKI and connectivity",
+        "url": null
+      }
+    },
+    "service-mesh-concepts": {
+      "week": 3,
+      "module": "m15",
+      "title": "Observability, Falco runtime detection and service mesh security",
+      "lecture": {
+        "title": "Observability, Falco runtime detection and service mesh security",
+        "url": null
+      }
+    },
+    "compliance": {
+      "week": 3,
+      "module": "m16",
+      "title": "Security principles, compliance frameworks and the CIS Benchmark",
+      "lecture": {
+        "title": "Security principles, compliance frameworks and the CIS Benchmark",
+        "url": null
+      }
+    },
+    "isolation": {
+      "week": 1,
+      "module": "m3",
+      "title": "Isolation: namespaces, quotas and sandboxes",
+      "lecture": {
+        "title": "Isolation: namespaces, quotas and sandboxes",
+        "url": null
+      }
+    },
+    "k8s-networking-concepts": {
+      "week": 2,
+      "module": "m6",
+      "title": "Network and storage security",
+      "lecture": {
+        "title": "Network and storage security",
+        "url": null
+      }
+    },
+    "persistent-volumes": {
+      "week": 2,
+      "module": "m6",
+      "title": "Network and storage security",
+      "lecture": {
+        "title": "Network and storage security",
+        "url": null
+      }
+    },
+    "auth-admission": {
+      "week": 2,
+      "module": "m7",
+      "title": "Authentication and authorization: users, ServiceAccounts and RBAC",
+      "lecture": {
+        "title": "Authentication and authorization: users, ServiceAccounts and RBAC",
+        "url": null
+      }
+    },
+    "rbac": {
+      "week": 2,
+      "module": "m7",
+      "title": "Authentication and authorization: users, ServiceAccounts and RBAC",
+      "lecture": {
+        "title": "Authentication and authorization: users, ServiceAccounts and RBAC",
+        "url": null
+      }
+    },
+    "pod-security-standards": {
+      "week": 2,
+      "module": "m8",
+      "title": "Pod Security Standards and Pod Security Admission",
+      "lecture": {
+        "title": "Pod Security Standards and Pod Security Admission",
+        "url": null
+      }
+    },
+    "config-secrets": {
+      "week": 2,
+      "module": "m9",
+      "title": "Secrets and audit logging",
+      "lecture": {
+        "title": "Secrets and audit logging",
+        "url": null
+      }
+    },
+    "audit-logging": {
+      "week": 2,
+      "module": "m9",
+      "title": "Secrets and audit logging",
+      "lecture": {
+        "title": "Secrets and audit logging",
+        "url": null
+      }
+    },
+    "network-policy": {
+      "week": 2,
+      "module": "m10",
+      "title": "Network Policy",
+      "lecture": {
+        "title": "Network Policy",
+        "url": null
+      }
+    },
+    "supply-chain": {
+      "week": 3,
+      "module": "m13",
+      "title": "Supply chain security: images, registries, signing and SBOMs",
+      "lecture": {
+        "title": "Supply chain security: images, registries, signing and SBOMs",
+        "url": null
+      }
+    },
+    "observability-concepts": {
+      "week": 3,
+      "module": "m15",
+      "title": "Observability, Falco runtime detection and service mesh security",
+      "lecture": {
+        "title": "Observability, Falco runtime detection and service mesh security",
+        "url": null
+      }
+    }
+  }
+}
