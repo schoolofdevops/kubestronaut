@@ -128,8 +128,8 @@ footer, header, hgroup, main, menu, nav, section {
   .big{ fill:var(--ink); font-size:60px; font-weight:700; }
   .ann-r{ fill:#c62828; font-size:20px; }
   .ann-g{ fill:#2e7d32; font-size:20px; }
-  .mono{ font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-  .mono-sm{ font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size:16px; }
+  .mono{ font-family:'JetBrains Mono',ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+  .mono-sm{ font-family:'JetBrains Mono',ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size:16px; }
 
   /* Subtle micro-motion & current-beat focus for interactive learners */
   .reveal svg g.fragment{ transition:opacity .22s ease, transform .22s ease; }
@@ -140,7 +140,7 @@ footer, header, hgroup, main, menu, nav, section {
   .reveal svg g.cf-opt:hover rect{ stroke-width:3.6 !important; }
 
   /* Interactive Browser HUD (100% hidden in print, headless PNG audit, and video render) */
-  .cf-ux-hud{ position:fixed; inset:0; pointer-events:none; z-index:28; font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .cf-ux-hud{ position:fixed; inset:0; pointer-events:none; z-index:28; font-family:'JetBrains Mono',ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
   .cf-prog{ position:absolute; left:0; bottom:0; height:3px; background:#1565c0; opacity:.45; transition:width .25s ease; }
   .cf-hint{
     position:absolute; bottom:12px; left:22px; font-size:11.5px; color:#9e9e9e;
@@ -178,7 +178,7 @@ footer, header, hgroup, main, menu, nav, section {
   }
   .reveal:hover .cf-copy-btn.has-code{ display:inline-flex; opacity:.88; }
   .cf-copy-btn:hover{ opacity:1 !important; border-color:#1e1e1e; background:#f5f9ff; }
-  .cf-beats{ font-size:11px; letter-spacing:2px; color:#9e9e9e; font-family:ui-monospace, monospace; }
+  .cf-beats{ font-size:11px; letter-spacing:2px; color:#9e9e9e; font-family:'JetBrains Mono',ui-monospace, monospace; }
   @media print { .cf-ux-hud, .kbd-hint { display:none !important; } }
   html.fonts-ready .cf-ux-hud, html.cf-video-capture .cf-ux-hud { display:none !important; }
 
