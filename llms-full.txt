@@ -18,7 +18,7 @@ Free on this site: lessons, labs and slide decks (CC BY-NC-SA 4.0). Paid, on Ude
 - [KCNA: Kubernetes and Cloud Native Associate](https://kubestronaut.schoolofdevops.com/exams/kcna/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
 - [CKAD: Certified Kubernetes Application Developer](https://kubestronaut.schoolofdevops.com/exams/ckad/): hands-on exam, 120 minutes, pass mark 66%. Course: Planned.
 - [CKA: Certified Kubernetes Administrator](https://kubestronaut.schoolofdevops.com/exams/cka/): hands-on exam, 120 minutes, pass mark 66%. Course: Open.
-- [KCSA: Kubernetes and Cloud Native Security Associate](https://kubestronaut.schoolofdevops.com/exams/kcsa/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: Planned.
+- [KCSA: Kubernetes and Cloud Native Security Associate](https://kubestronaut.schoolofdevops.com/exams/kcsa/): multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Course: In build.
 - [CKS: Certified Kubernetes Security Specialist](https://kubestronaut.schoolofdevops.com/exams/cks/): hands-on exam, 120 minutes, pass mark 67%. Course: Open.
 - [CKNE: Certified Kubernetes Network Engineer](https://kubestronaut.schoolofdevops.com/exams/ckne/): hands-on exam, 120 minutes, pass mark 67%. Course: Open.
 - [LFCS: Linux Foundation Certified System Administrator](https://kubestronaut.schoolofdevops.com/exams/lfcs/): hands-on exam, 120 minutes, pass mark 67%. Course: Planned.
@@ -80,7 +80,7 @@ hands-on exam, 120 minutes, pass mark 66%. Counts for: Kubestronaut, Golden Kube
 Curriculum source: https://raw.githubusercontent.com/cncf/curriculum/main/CKA_Curriculum_v1.37.pdf (checked 8 December 2026). Curriculum (c) Cloud Native Computing Foundation, CC BY 4.0.
 
 ### KCSA: Kubernetes and Cloud Native Security Associate
-multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Counts for: Kubestronaut, Golden Kubestronaut. Course status: Planned.
+multiple choice exam, 90 minutes, 60 questions, pass mark 75%. Counts for: Kubestronaut, Golden Kubestronaut. Course status: In build.
 - Overview of Cloud Native Security (14%): The 4Cs of Cloud Native Security; Cloud Provider and Infrastructure Security; Controls and Frameworks; Isolation Techniques; Artifact Repository and Image Security; Workload and Application Code Security
 - Kubernetes Cluster Component Security (22%): API Server; Controller Manager; Scheduler; Kubelet; Container Runtime; KubeProxy; Pod; Etcd; Container Networking; Client Security; Storage
 - Kubernetes Security Fundamentals (22%): Pod Security Standards; Pod Security Admissions; Authentication; Authorization; Secrets; Isolation and Segmentation; Audit Logging; Network Policy
