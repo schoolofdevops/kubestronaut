@@ -1,0 +1,204 @@
+{
+  "course": "606-ckne",
+  "udemy": null,
+  "topics": {
+    "ipam": {
+      "week": 1,
+      "module": "m3",
+      "title": "IPAM and pod CIDRs",
+      "lecture": {
+        "title": "IPAM and pod CIDRs",
+        "url": null
+      }
+    },
+    "packet-tools": {
+      "week": 1,
+      "module": "m4",
+      "title": "Pod connectivity and packet-level tools",
+      "lecture": {
+        "title": "Pod connectivity and packet-level tools",
+        "url": null
+      }
+    },
+    "multi-interface-pods": {
+      "week": 2,
+      "module": "m5",
+      "title": "Multi-interface pods",
+      "lecture": {
+        "title": "Multi-interface pods",
+        "url": null
+      }
+    },
+    "endpoint-availability": {
+      "week": 2,
+      "module": "m6",
+      "title": "L4 Services and endpoint availability",
+      "lecture": {
+        "title": "L4 Services and endpoint availability",
+        "url": null
+      }
+    },
+    "kube-proxy-alternatives": {
+      "week": 2,
+      "module": "m7",
+      "title": "kube-proxy and its replacements",
+      "lecture": {
+        "title": "kube-proxy and its replacements",
+        "url": null
+      }
+    },
+    "gateway-tls": {
+      "week": 3,
+      "module": "m11",
+      "title": "TLS for Gateway API",
+      "lecture": {
+        "title": "TLS for Gateway API",
+        "url": null
+      }
+    },
+    "transit-encryption": {
+      "week": 5,
+      "module": "m16",
+      "title": "Encryption in transit",
+      "lecture": {
+        "title": "Encryption in transit",
+        "url": null
+      }
+    },
+    "workload-authz": {
+      "week": 4,
+      "module": "m14",
+      "title": "Mutual TLS between pods",
+      "lecture": {
+        "title": "Mutual TLS between pods",
+        "url": null
+      }
+    },
+    "network-routing": {
+      "week": 5,
+      "module": "m18",
+      "title": "Routing to expose networks",
+      "lecture": {
+        "title": "Routing to expose networks",
+        "url": null
+      }
+    },
+    "egress-gateways": {
+      "week": 5,
+      "module": "m17",
+      "title": "Egress gateways",
+      "lecture": {
+        "title": "Egress gateways",
+        "url": null
+      }
+    },
+    "multi-cluster": {
+      "week": 5,
+      "module": "m19",
+      "title": "Cross-cluster Services",
+      "lecture": {
+        "title": "Cross-cluster Services",
+        "url": null
+      }
+    },
+    "llm-traffic": {
+      "week": 6,
+      "module": "m20",
+      "title": "Traffic for LLM inference",
+      "lecture": {
+        "title": "Traffic for LLM inference",
+        "url": null
+      }
+    },
+    "network-metrics": {
+      "week": 6,
+      "module": "m21",
+      "title": "Network health from metrics",
+      "lecture": {
+        "title": "Network health from metrics",
+        "url": null
+      }
+    },
+    "traffic-audit-logs": {
+      "week": 6,
+      "module": "m22",
+      "title": "Flows and traffic logs",
+      "lecture": {
+        "title": "Flows and traffic logs",
+        "url": null
+      }
+    },
+    "network-tracing": {
+      "week": 6,
+      "module": "m23",
+      "title": "Tracing network performance",
+      "lecture": {
+        "title": "Tracing network performance",
+        "url": null
+      }
+    },
+    "cni-extension-interfaces": {
+      "week": 1,
+      "module": "m2",
+      "title": "Installing and repairing a CNI",
+      "lecture": {
+        "title": "Installing and repairing a CNI",
+        "url": null
+      }
+    },
+    "pod-connectivity": {
+      "week": 1,
+      "module": "m4",
+      "title": "Pod connectivity and packet-level tools",
+      "lecture": {
+        "title": "Pod connectivity and packet-level tools",
+        "url": null
+      }
+    },
+    "services": {
+      "week": 2,
+      "module": "m6",
+      "title": "L4 Services and endpoint availability",
+      "lecture": {
+        "title": "L4 Services and endpoint availability",
+        "url": null
+      }
+    },
+    "coredns": {
+      "week": 2,
+      "module": "m8",
+      "title": "Customising CoreDNS",
+      "lecture": {
+        "title": "Customising CoreDNS",
+        "url": null
+      }
+    },
+    "troubleshoot-services": {
+      "week": 3,
+      "module": "m9",
+      "title": "Troubleshooting Service traffic across layers",
+      "lecture": {
+        "title": "Troubleshooting Service traffic across layers",
+        "url": null
+      }
+    },
+    "gateway-api": {
+      "week": 3,
+      "module": "m10",
+      "title": "Gateway API traffic management",
+      "lecture": {
+        "title": "Gateway API traffic management",
+        "url": null
+      }
+    },
+    "network-policy": {
+      "week": 4,
+      "module": "m12",
+      "title": "Network policies",
+      "lecture": {
+        "title": "Network policies",
+        "url": null
+      }
+    }
+  }
+}
