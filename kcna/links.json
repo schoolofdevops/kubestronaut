@@ -1,0 +1,105 @@
+{
+  "course": "601-kcna",
+  "udemy": "https://www.udemy.com/course/kcna-exam-prep-in-5-weeks/",
+  "topics": {
+    "k8s-core": {
+      "week": 1,
+      "module": "m3",
+      "title": "Kubernetes architecture: the control plane and the nodes",
+      "lecture": {
+        "title": "Kubernetes architecture: the control plane and the nodes",
+        "url": "https://www.udemy.com/course/kcna-exam-prep-in-5-weeks/"
+      }
+    },
+    "k8s-networking-concepts": {
+      "week": 2,
+      "module": "m7",
+      "title": "Networking: Services, Ingress, policy and mesh",
+      "lecture": {
+        "title": "Networking: Services, Ingress, policy and mesh",
+        "url": "https://www.udemy.com/course/kcna-exam-prep-in-5-weeks/"
+      }
+    },
+    "k8s-security-concepts": {
+      "week": 2,
+      "module": "m8",
+      "title": "Kubernetes security: RBAC, admission and Pod Security",
+      "lecture": {
+        "title": "Kubernetes security: RBAC, admission and Pod Security",
+        "url": "https://www.udemy.com/course/kcna-exam-prep-in-5-weeks/"
+      }
+    },
+    "app-delivery-concepts": {
+      "week": 3,
+      "module": "m11",
+      "title": "Application delivery: GitOps, CI/CD and packaging",
+      "lecture": {
+        "title": "Application delivery: GitOps, CI/CD and packaging",
+        "url": "https://www.udemy.com/course/kcna-exam-prep-in-5-weeks/"
+      }
+    },
+    "cncf-ecosystem": {
+      "week": 3,
+      "module": "m14",
+      "title": "The cloud native ecosystem and the CNCF community",
+      "lecture": {
+        "title": "The cloud native ecosystem and the CNCF community",
+        "url": "https://www.udemy.com/course/kcna-exam-prep-in-5-weeks/"
+      }
+    },
+    "observability-concepts": {
+      "week": 3,
+      "module": "m13",
+      "title": "Observability: metrics, logs, traces and cost",
+      "lecture": {
+        "title": "Observability: metrics, logs, traces and cost",
+        "url": "https://www.udemy.com/course/kcna-exam-prep-in-5-weeks/"
+      }
+    },
+    "images": {
+      "week": 1,
+      "module": "m2",
+      "title": "Containers, images and runtimes",
+      "lecture": {
+        "title": "Containers, images and runtimes",
+        "url": "https://www.udemy.com/course/kcna-exam-prep-in-5-weeks/"
+      }
+    },
+    "scheduling-admission": {
+      "week": 2,
+      "module": "m6",
+      "title": "Scheduling: where a Pod runs and why",
+      "lecture": {
+        "title": "Scheduling: where a Pod runs and why",
+        "url": "https://www.udemy.com/course/kcna-exam-prep-in-5-weeks/"
+      }
+    },
+    "persistent-volumes": {
+      "week": 2,
+      "module": "m9",
+      "title": "Storage: volumes, claims and classes",
+      "lecture": {
+        "title": "Storage: volumes, claims and classes",
+        "url": "https://www.udemy.com/course/kcna-exam-prep-in-5-weeks/"
+      }
+    },
+    "app-debugging": {
+      "week": 3,
+      "module": "m10",
+      "title": "Debugging applications with kubectl",
+      "lecture": {
+        "title": "Debugging applications with kubectl",
+        "url": "https://www.udemy.com/course/kcna-exam-prep-in-5-weeks/"
+      }
+    },
+    "troubleshoot-nodes": {
+      "week": 3,
+      "module": "m12",
+      "title": "Kubernetes troubleshooting: Pod failures and node readiness",
+      "lecture": {
+        "title": "Kubernetes troubleshooting: Pod failures and node readiness",
+        "url": "https://www.udemy.com/course/kcna-exam-prep-in-5-weeks/"
+      }
+    }
+  }
+}
